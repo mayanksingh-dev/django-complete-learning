@@ -1,17 +1,39 @@
-# Chapter 04: Django Project Structure
+# Chapter 04: Creating Your First Django Project
 
 ## 1. Introduction
 
-After creating a Django project, Django automatically generates several important files and folders.
+After installing Django, the next step is to create our first Django project.
 
-These files help manage the application, configuration, URLs, and server communication.
+A Django project is a collection of settings and applications that work together to build a complete web application.
 
-## 2. Project Structure
+## 2. Create a Django Project
+
+First, open Terminal and navigate to your project folder.
+
+Make sure your Virtual Environment is activated.
+
+Run this command:
+
+```bash
+django-admin startproject myproject .
+```
+
+### Explanation
+
+- `django-admin` is Django's command-line utility.
+- `startproject` creates a new Django project.
+- `myproject` is the name of our project.
+- `.` creates the project files in the current directory instead of creating an extra nested folder.
+
+## 3. Project Structure
+
+After running the command, Django creates the following files:
 
 ```text
 django_learning/
 │
 ├── .venv/
+│
 ├── manage.py
 │
 └── myproject/
@@ -22,73 +44,82 @@ django_learning/
     └── wsgi.py
 ```
 
-## 3. Explanation of Files
+## 4. Start Django Development Server
 
-### manage.py
-
-This file is used to execute Django management commands.
-
-Example:
+To start the Django development server, run:
 
 ```bash
 python manage.py runserver
 ```
 
-### settings.py
+After running the command, Django starts the local development server.
 
-This file contains project configuration.
+You will see an address similar to:
 
-Examples:
-- Database settings
-- Installed applications
-- Middleware
-- Templates
-- Security settings
+```text
+http://127.0.0.1:8000/
+```
 
-### urls.py
+## 5. Open Django Project in Browser
 
-This file manages URL routing.
+Open your browser and enter:
 
-It connects website URLs to their corresponding Views.
+```text
+http://127.0.0.1:8000/
+```
 
-### __init__.py
+If everything is working correctly, you will see the Django welcome page.
 
-This file identifies the directory as a Python package.
+This means your first Django project is running successfully!
 
-### wsgi.py
+## 6. What is runserver?
 
-It provides the WSGI application entry point for synchronous web server deployments.
+`runserver` is a Django management command used to start the local development server.
 
-### asgi.py
+It helps developers test their applications locally.
 
-It provides the ASGI application entry point for asynchronous web server deployments.
+Important: The development server is not intended for production deployment.
 
-## 4. Important Django Commands
+## 7. How to Stop the Server
+
+To stop the Django development server, go to Terminal and press:
+
+```text
+CTRL + C
+```
+
+## 8. Important Commands
 
 | Command | Purpose |
 |---|---|
+| `django-admin startproject myproject .` | Create Django project |
 | `python manage.py runserver` | Start development server |
 | `python manage.py check` | Check project configuration |
-| `python manage.py help` | Show available commands |
+| `CTRL + C` | Stop development server |
 
-## 5. Practice Questions
+## 9. Practice Tasks
 
-1. What is the purpose of manage.py?
-2. What do we configure in settings.py?
-3. What is URL routing?
-4. What is the difference between WSGI and ASGI?
-5. Why is __init__.py used?
+1. Create a Django project named `myproject`.
+2. Identify the `manage.py` file.
+3. Start the Django development server.
+4. Open the project in your browser.
+5. Stop the server using CTRL + C.
 
-## 6. What I Learned Today
+## 10. What I Learned Today
 
-- Django project structure
-- Purpose of manage.py
-- Settings configuration
-- URL routing
-- WSGI and ASGI
+- How to create a Django project.
+- Understanding the startproject command.
+- Understanding basic project structure.
+- How to start the Django development server.
+- How to open Django locally in a browser.
+- How to stop the development server.
 
 ---
 
-**Next Chapter:** Running Your First Django Server.
+**Project Name:** myproject
+
+**Framework:** Django
+
+**Next Chapter:** Understanding Django Project Structure.
 
 **Learning Path:** Python Full Stack Development
