@@ -28,9 +28,17 @@ This command moves us inside the project folder.
 
 ## 4. Create Virtual Environment
 
+On macOS:
 ```bash
 python3 -m venv .venv
 ```
+On Windows:
+
+```bash
+python -m venv myenv
+
+```
+
 
 This command creates an isolated Python environment named `.venv`.
 
@@ -40,6 +48,11 @@ On macOS:
 
 ```bash
 source .venv/bin/activate
+```
+On Windows:
+
+```bash
+venv\Scripts\activate
 ```
 
 After activation, you should see `(.venv)` at the beginning of your Terminal prompt.
